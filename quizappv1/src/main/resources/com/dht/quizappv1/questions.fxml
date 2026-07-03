@@ -1,17 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.scene.control.Button?>
 <?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.RadioButton?>
 <?import javafx.scene.control.TableView?>
 <?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Text?>
 
-
-<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" styleClass="Container" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.dht.quizappv1.QuestionsController">
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="643.0" prefWidth="865.0" styleClass="Container" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.dht.quizappv1.QuestionsController">
    <children>
       <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="Subject" text="Quản lý câu hỏi" />
-      <TextArea prefHeight="98.0" prefWidth="600.0" />
-      <ComboBox fx:id="cbCates" prefWidth="150.0" styleClass="Button" />
+      <TextArea fx:id="TA" prefHeight="98.0" prefWidth="600.0" promptText="Nội dung câu hỏi..." />
+      <HBox styleClass="Container">
+         <children>
+            <ComboBox fx:id="cbCates" prefWidth="150.0" styleClass="Button" />
+            <ComboBox fx:id="cbLevel" prefWidth="150.0" styleClass="Button" />
+         </children>
+      </HBox>
+      <VBox fx:id="vbox" prefHeight="172.0" prefWidth="845.0">
+         <children>
+            <HBox prefHeight="0.0" prefWidth="845.0" styleClass="Container">
+               <children>
+                  <RadioButton mnemonicParsing="false" />
+                  <TextField styleClass="Input" />
+               </children>
+            </HBox>
+            <HBox layoutX="10.0" layoutY="10.0" prefHeight="72.0" prefWidth="845.0" styleClass="Container">
+               <children>
+                  <RadioButton mnemonicParsing="false" />
+                  <TextField styleClass="Input" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+      <HBox prefHeight="97.0" prefWidth="845.0" styleClass="Container">
+         <children>
+            <Button mnemonicParsing="false" onAction="#addQuestion" style="-fx-background-color: wheat;" styleClass="Button" text="Thêm câu hỏi" />
+            <Button mnemonicParsing="false" onAction="#addChoice" style="-fx-background-color: pink;" styleClass="Button" text="Thêm phương án" />
+         </children>
+      </HBox>
       <TableView fx:id="tvQuestions" prefHeight="200.0" prefWidth="200.0" />
    </children>
 </VBox>

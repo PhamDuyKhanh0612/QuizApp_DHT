@@ -14,9 +14,13 @@
 }
 
 .Button {
-    -fx-background-color: darkblue;
+    -fx-background-color: pink;
     -fx-text-fill: white;
     -fx-font-size: 16;
     -fx-pref-width: 250;
     -fx-padding: 10;
+}
+
+.Input {
+    -fx-pref-width: 250;
 }

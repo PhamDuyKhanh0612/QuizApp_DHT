@@ -50,7 +50,15 @@ public class Question {
             return this;
         }
         
-        // ...
+        public Builder setCategory(Category cate_id) {
+            this.category = cate_id;
+            return this;
+        }
+        
+        public Builder setLevel(Level lv_id) {
+            this.level = lv_id;
+            return this;
+        }
         
         public Question build() {
             return new Question(this);
